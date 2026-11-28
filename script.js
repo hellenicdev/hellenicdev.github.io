@@ -88,81 +88,49 @@ if (utmSource) {
 
 
 // =====================
-// SupportFast chatbot (deferred to idle)
+// AI agent (loaded on click) and Ko-fi iframe name
 // =====================
 (function() {
-  function loadSupportFast() {
-    var s = document.createElement('script');
-    s.id = 'supportfast-script';
-    s.src = 'https://cdn.supportfast.ai/chatbot.js';
-    s.setAttribute('data-chatbot-id', 'bot-09dcew6lcq');
-    s.defer = true;
-    document.body.appendChild(s);
-  }
-
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(loadSupportFast, { timeout: 5000 });
-  } else {
-    setTimeout(loadSupportFast, 5000);
-  }
-})();
-
-
-// =====================
-// Popup ad (safe) — dialog with focus trap
-// =====================
-window.addEventListener("load", () => {
-  const popup = document.getElementById('popup-ad');
-  const closeBtn = document.getElementById('popupCloseBtn');
-  if (!popup || !closeBtn) return;
-
-  function setBackgroundInert(inert) {
-    const targets = document.querySelectorAll('header, main, footer, nav');
-    targets.forEach((el) => {
-      if (inert) el.setAttribute('inert', '');
-      else el.removeAttribute('inert');
+  var btn = document.getElementById('agentLoad');
+  var box = document.getElementById('agentFacade');
+  if (btn && box) {
+    btn.addEventListener('click', function() {
+      box.className = 'responsive-iframe';
+      box.innerHTML = '<iframe loading="lazy" title="AI Agent" src="https://app.supportfast.ai/chatbot-iframe/bot-09dcew6lcq" style="width:100%;height:100%;border:0"></iframe>';
     });
   }
 
-  function openPopup() {
-    popup.style.display = 'block';
-    popup.setAttribute('aria-hidden', 'false');
-    setBackgroundInert(true);
-    closeBtn.focus();
-    popup.addEventListener('keydown', trapFocus);
+  var subBtn = document.getElementById('substackLoad');
+  var subWrap = document.getElementById('substackWrap');
+  if (subBtn && subWrap) {
+    subBtn.addEventListener('click', function() {
+      subWrap.innerHTML = '<iframe src="https://hellenicdev.substack.com/embed" class="contact-substack" title="Subscribe on Substack" loading="lazy"></iframe>';
+    });
   }
 
-  function closePopup() {
-    popup.style.display = 'none';
-    popup.setAttribute('aria-hidden', 'true');
-    setBackgroundInert(false);
-    popup.removeEventListener('keydown', trapFocus);
-  }
+  document.querySelectorAll('a[href="#older-projects"]').forEach(function(link) {
+    link.addEventListener('click', function() {
+      var details = document.getElementById('older-projects');
+      if (details) details.open = true;
+    });
+  });
 
-  function trapFocus(e) {
-    const focusable = popup.querySelectorAll('a, button, [tabindex]:not([tabindex="-1"])');
-    if (!focusable.length) return;
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (e.key === 'Tab') {
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
+  function labelKofiFrames() {
+    document.querySelectorAll('iframe').forEach(function(frame) {
+      if (frame.getAttribute('title')) return;
+      var id = frame.id || '';
+      var src = frame.getAttribute('src') || '';
+      if (id.indexOf('kofi') !== -1 || src.indexOf('ko-fi') !== -1) {
+        frame.title = 'Donate on Ko-fi';
       }
-    }
-    if (e.key === 'Escape') closePopup();
+    });
   }
 
-  closeBtn.addEventListener('click', closePopup);
-
-  if (!sessionStorage.getItem('hd_popup_shown')) {
-    sessionStorage.setItem('hd_popup_shown', '1');
-    setTimeout(openPopup, 5000);
+  labelKofiFrames();
+  if (document.body) {
+    new MutationObserver(labelKofiFrames).observe(document.body, { childList: true, subtree: true });
   }
-});
+})();
 
 
 // =====================
