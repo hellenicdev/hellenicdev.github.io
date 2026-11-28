@@ -397,9 +397,15 @@ header {
 	color:#7360F2;
 }
 
-.contact-substack {
-	border: 1px solid #EEE;
-	background: white
+#contact .contact-substack {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: 320px;
+	margin: 0;
+	border: 0;
+	border-radius: 8px;
+	background: #1a1a1a;
 }
 
 .popup-ad {
@@ -484,10 +490,34 @@ header {
   margin-top: 60px;
 }
 
+#contact {
+	width: 100%;
+	max-width: 40rem;
+	margin: 0 auto 1rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
+.contact-email a {
+	display: inline-block;
+	color: #38bdf8;
+	font-weight: 700;
+	font-size: 1.15rem;
+	padding: 0.55rem 1rem;
+	border: 1px solid #38bdf8;
+	border-radius: 999px;
+	text-decoration: none;
+}
+
 .contacts {
-	text-align:center;
-	margin-bottom:40px;
-	margin: 0 auto;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	width: 100%;
+	text-align: center;
+	margin: 0 auto 0.5rem;
 }
 .contacts a {
 	display:inline-flex;
@@ -496,6 +526,38 @@ header {
 	min-width:44px;
 	min-height:44px;
 	text-decoration:none;
+}
+
+.substack-card {
+	box-sizing: border-box;
+	width: min(100%, 24rem);
+	margin: 1.25rem auto 0;
+	padding: 1.15rem 1rem 1rem;
+	background: #1a1a1a;
+	border: 1px solid #333;
+	border-radius: 12px;
+	text-align: center;
+}
+
+.substack-card p {
+	margin: 0.35rem 0;
+	color: #ccc;
+}
+
+.substack-title {
+	color: #fff;
+	font-weight: 700;
+}
+
+#substackLoad {
+	margin-top: 0.7rem;
+	background: transparent;
+	color: #e5e5e5;
+	border: 1px solid #38bdf8;
+	border-radius: 8px;
+	padding: 0.85rem 1.1rem;
+	font: 700 1rem/1.2 sans-serif;
+	cursor: pointer;
 }
 
 /* SECRET 7 */

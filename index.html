@@ -181,14 +181,22 @@ h2{text-align:center;display:inline-block;margin:40px auto 20px;border-bottom:3p
 h2.left-align{display:block;margin-left:0;border-bottom:3px solid #19336e;padding-bottom:5px}
 .footer{text-align:center;padding:20px;font-size:14px;color:#999}
 iframe{display:block;width:100%;max-width:100%}
-.contact-email{font-size:1.15rem;margin:0 0 1rem}
-.contact-email a{color:#38bdf8;font-weight:700}
-.substack-wrap{width:100%;max-width:480px}
-.contact-substack{width:100%;max-width:100%;height:320px;border:0}
-.older-projects{width:100%;max-width:900px;margin:1.5rem 0 0}
-.older-projects summary{cursor:pointer;font-weight:700;font-size:1.25rem;color:#fff;padding:.4rem 0;border-bottom:3px solid #19336e}
+main{width:100%;max-width:900px}
+.game-list,.older-projects,#newsletter,#updates,#ai-agent,#latest-upload,.coming-next{margin-left:auto;margin-right:auto}
+#contact{width:100%;max-width:40rem;margin:0 auto 1rem;display:flex;flex-direction:column;align-items:center;text-align:center}
+.contact-email{margin:0 0 1rem}
+.contact-email a{display:inline-block;color:#38bdf8;font-weight:700;font-size:1.15rem;padding:.55rem 1rem;border:1px solid #38bdf8;border-radius:999px;text-decoration:none}
+.contacts{display:flex;justify-content:center;flex-wrap:wrap;width:100%;margin:0 auto .5rem}
+.substack-card{box-sizing:border-box;width:min(100%,24rem);margin:1.25rem auto 0;padding:1.15rem 1rem 1rem;background:#1a1a1a;border:1px solid #333;border-radius:12px;text-align:center}
+.substack-card p{margin:.35rem 0;color:#ccc}
+.substack-title{color:#fff;font-weight:700}
+.substack-open{color:#38bdf8;font-weight:700}
+#contact .contact-substack{display:block;width:100%;max-width:100%;height:320px;margin:0;border:0;border-radius:8px;background:#1a1a1a}
+.older-projects{width:100%;max-width:900px;margin:1.5rem auto 0;text-align:center}
+.older-projects summary{cursor:pointer;font-weight:700;font-size:1.25rem;color:#fff;padding:.4rem 0;border-bottom:3px solid #19336e;display:inline-block}
 .agent-facade{background:#222;border-radius:10px;min-height:200px;display:flex;align-items:center;justify-content:center;padding:1.5rem;text-align:center}
-.agent-facade button,.substack-wrap button{background:#19336e;color:#fff;border:1px solid #38bdf8;border-radius:8px;padding:.85rem 1.1rem;font:700 1rem/1.2 sans-serif;cursor:pointer}
+.agent-facade button,#substackLoad{background:#19336e;color:#fff;border:1px solid #38bdf8;border-radius:8px;padding:.85rem 1.1rem;font:700 1rem/1.2 sans-serif;cursor:pointer}
+#substackLoad{margin-top:.7rem;background:transparent;color:#e5e5e5}
 .townsquare-avatar__plate-name{color:#5a2508!important}
 :focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
 .game-list{width:100%;max-width:900px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem;margin-top:2rem}
@@ -204,7 +212,7 @@ iframe{display:block;width:100%;max-width:100%}
 .project-extra-wrapper{grid-column:1/-1;overflow:hidden;max-height:0;visibility:hidden}
 .project-extra-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem}
 .project-extra{opacity:0;transform:translateY(36px)}
-@media(max-width:768px){body{padding:1rem}h1{font-size:2rem}h2{font-size:1.5rem}#menuButton{font-size:18px;padding:3px 6px}#sideMenu{width:200px;padding-top:50px}.game-list{grid-template-columns:1fr;gap:1rem}}
+@media(max-width:768px){body{padding:1rem}h1{font-size:2rem}h2{font-size:1.5rem}#menuButton{font-size:18px;padding:3px 6px}#sideMenu{width:200px;padding-top:50px}.game-list{grid-template-columns:1fr;gap:1rem}.contact-email a{font-size:1rem;overflow-wrap:anywhere}.substack-card{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 <link rel="stylesheet" href="/style.min.css">
@@ -283,8 +291,10 @@ Here's to learning, building, and innovating — together. 🚀</p>
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
     </a>
   </div>
-  <div class="substack-wrap" id="substackWrap">
-    <p class="contact-email"><a href="https://hellenicdev.substack.com">Subscribe on Substack</a></p>
+  <div class="substack-card" id="substackWrap">
+    <p class="substack-title">Subscribe on Substack</p>
+    <p>Notes on new projects.</p>
+    <p><a class="substack-open" href="https://hellenicdev.substack.com">hellenicdev.substack.com</a></p>
     <button type="button" id="substackLoad">Show signup form</button>
   </div>
 </section>
