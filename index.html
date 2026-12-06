@@ -33,7 +33,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" href="https://hellenicdev.eu">
-<link rel="preload" as="image" href="/logo-300.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/logo.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://consent.cookiebot.com">
 <link rel="preconnect" href="https://townsquare.cauenapier.com" crossorigin>
 <link rel="stylesheet" href="https://townsquare.cauenapier.com/widget.css" media="print" onload="this.media='all'">
@@ -174,7 +174,7 @@ body{font-family:sans-serif;background:#111;color:#fff;margin:0;padding:2rem;dis
 #sideMenu{position:fixed;top:0;left:-250px;width:250px;height:100%;background:#fff;padding-top:60px;transition:left .3s;z-index:999;box-shadow:2px 0 10px rgba(0,0,0,.2);visibility:hidden}
 #sideMenu a{display:block;padding:12px 20px;text-decoration:none;color:#000;font-weight:700}
 header{text-align:center;position:relative}
-.logo{width:150px;height:auto;margin-bottom:1.5rem;cursor:pointer;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.logo{width:min(440px,100%);height:auto;margin-bottom:1.5rem;cursor:pointer}
 h1{font-size:3rem;margin-bottom:2rem;letter-spacing:2px;text-align:center}
 h4,.subtitle{text-align:center;max-width:800px;font-weight:400;color:#ccc;margin:10px auto}
 h2{text-align:center;display:inline-block;margin:40px auto 20px;border-bottom:3px solid #19336e;padding-bottom:5px}
@@ -242,11 +242,11 @@ main{width:100%;max-width:900px}
 
 <header>
 <picture>
-  <source srcset="/logo-300.webp" type="image/webp">
+  <source srcset="/logo.webp" type="image/webp">
   <img
-    src="/logo-300.webp"
-    width="150"
-    height="150"
+    src="/logo.png"
+    width="720"
+    height="418"
     class="logo"
     alt="HellenicDev logo"
     fetchpriority="high"
