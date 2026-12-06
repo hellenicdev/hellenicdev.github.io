@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
-  <rect width="96" height="96" rx="16" fill="#19336e"/>
-  <text x="48" y="62" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">HD</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><rect width="96" height="96" fill="#19336e" rx="16"/><text x="48" y="62" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="bold" text-anchor="middle">HD</text></svg>
