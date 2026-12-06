@@ -1,4 +1,4 @@
-const CACHE = "hellenicdev-v7";
+const CACHE = "hellenicdev-v8";
 const STATIC_ASSETS = [
   "/",
   "/style.min.css",
@@ -6,6 +6,7 @@ const STATIC_ASSETS = [
   "/js/consent-analytics.js",
   "/css/theme.css",
   "/css/components.css",
+  "/logo.webp",
   "/logo-300.webp",
   "/apple-touch-icon.png",
   "/favicon.ico",

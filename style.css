@@ -10,12 +10,10 @@ body {
 }
 
 .logo {
-  width: 150px;
+  width: min(440px, 100%);
   height: auto;
   margin-bottom: 1.5rem;
   cursor: pointer;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
 h1 {
