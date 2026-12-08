@@ -1,4 +1,4 @@
-const CACHE = "hellenicdev-v9";
+const CACHE = "hellenicdev-v10";
 const STATIC_ASSETS = [
   "/",
   "/style.min.css",
