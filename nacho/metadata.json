@@ -1,0 +1,15 @@
+{
+  "name": "Nacho Coin",
+  "symbol": "NACHO",
+  "description": "This is Nacho average coin. A cheesy community memecoin on Solana.",
+  "image": "https://hellenicdev.eu/nacho/nacho-coin-logo.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://hellenicdev.eu/nacho/nacho-coin-logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
