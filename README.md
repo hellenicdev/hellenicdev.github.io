@@ -19,7 +19,7 @@ The source of **[hellenicdev.eu](https://hellenicdev.eu)**: the home of Hellenic
 | --- | --- |
 | `index.html`, `style.min.css`, `script.min.js` | The home page (edit `style.css` / `script.js`, then re-minify) |
 | `css/`, `js/` | Shared theme, components and scripts used by Codriver and the currency converter, plus the consent-gated analytics snippet |
-| `css/winter-theme.css`, `js/winter-theme.js` | Temporary winter overlay for the main pages; see [WINTER_THEME.md](WINTER_THEME.md) |
+| `css/winter-theme.css`, `js/winter-theme.js` | Temporary lean winter overlay for the main pages; see [WINTER_THEME.md](WINTER_THEME.md) |
 | `404.html`, `offline.html`, `privacy-policy.html` | Error, offline and privacy pages |
 | `codriver/` | Codriver front end and its Python back end |
 | `currency-converter/` | Flask currency converter |

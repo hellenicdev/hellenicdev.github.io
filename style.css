@@ -10,8 +10,10 @@ body {
 }
 
 .logo {
-  width: min(440px, 100%);
-  height: auto;
+  width: min(180px, 42vw);
+  height: min(180px, 42vw);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   margin-bottom: 1.5rem;
   cursor: pointer;
 }
