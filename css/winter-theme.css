@@ -1,0 +1,44 @@
+/* Lean seasonal overlay. Active only with html.winter-theme. */
+html.winter-theme body {
+  background:
+    radial-gradient(900px 420px at 50% -120px, rgba(186, 214, 235, 0.12), transparent 62%),
+    #111;
+}
+
+html.winter-theme .logo {
+  width: min(180px, 42vw);
+  height: min(180px, 42vw);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+html.winter-theme .game-card,
+html.winter-theme .substack-card,
+html.winter-theme .announcement {
+  border: 1px solid rgba(214, 232, 245, 0.12);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.winter-note {
+  margin: 0 auto 1.25rem;
+  max-width: 36rem;
+  text-align: center;
+  color: #d5e4f0;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.winter-theme .winter-snow {
+    opacity: 0.55;
+  }
+}
